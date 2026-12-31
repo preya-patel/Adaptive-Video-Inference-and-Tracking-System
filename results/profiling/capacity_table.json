@@ -1,0 +1,100 @@
+{
+  "measured_on": "k3s node node-m3-ppzfq (16 vCPU), CPU only",
+  "c1_frames_per_s": 8.833184405797699,
+  "c1_definition": "640 px, one replica, one core, re-measured on k3s node node-m3-ppzfq (16 vCPU), CPU only (regular arrivals, 300 s probes)",
+  "slo_p95_ms": 324.1378864979197,
+  "target_rps": 34.933976139518926,
+  "variants": [
+    {
+      "variant": "fasterrcnn-mv3-320",
+      "cores_per_replica": 1,
+      "batch": 1,
+      "frames_per_s_per_replica": 0.0,
+      "hota": 20.5232895331385,
+      "source": "regular arrivals, 60 s probes",
+      "measured_on": "k3s node node-m3-ppzfq (16 vCPU), CPU only",
+      "frames_per_s_per_core": 0.0,
+      "relative_to_c1": 0.0,
+      "replicas_for_target": null,
+      "cores_for_target": null
+    },
+    {
+      "variant": "yolo26n-onnx-imgsz640",
+      "cores_per_replica": 1,
+      "batch": 1,
+      "frames_per_s_per_replica": 7.102819227331648,
+      "hota": 34.94147086319763,
+      "source": "regular arrivals, 60 s probes",
+      "measured_on": "k3s node node-m3-ppzfq (16 vCPU), CPU only",
+      "frames_per_s_per_core": 7.102819227331648,
+      "relative_to_c1": 0.8041062997246703,
+      "replicas_for_target": 5,
+      "cores_for_target": 5
+    },
+    {
+      "variant": "yolo26n-onnx-int8-imgsz640",
+      "cores_per_replica": 1,
+      "batch": 1,
+      "frames_per_s_per_replica": 5.229920738758032,
+      "hota": 33.420409616012996,
+      "source": "regular arrivals, 60 s probes",
+      "measured_on": "k3s node node-m3-ppzfq (16 vCPU), CPU only",
+      "frames_per_s_per_core": 5.229920738758032,
+      "relative_to_c1": 0.5920764809716133,
+      "replicas_for_target": 7,
+      "cores_for_target": 7
+    },
+    {
+      "variant": "yolo26n-pt-imgsz1280",
+      "cores_per_replica": 1,
+      "batch": 1,
+      "frames_per_s_per_replica": 0.0,
+      "hota": 46.658473077604185,
+      "source": "regular arrivals, 60 s probes",
+      "measured_on": "k3s node node-m3-ppzfq (16 vCPU), CPU only",
+      "frames_per_s_per_core": 0.0,
+      "relative_to_c1": 0.0,
+      "replicas_for_target": null,
+      "cores_for_target": null
+    },
+    {
+      "variant": "yolo26n-pt-imgsz1280",
+      "cores_per_replica": 2,
+      "batch": 1,
+      "frames_per_s_per_replica": 4.529752602356388,
+      "hota": 46.658473077604185,
+      "source": "regular arrivals, 300 s probes",
+      "measured_on": "k3s node node-m3-ppzfq (16 vCPU), CPU only",
+      "frames_per_s_per_core": 2.264876301178194,
+      "relative_to_c1": 0.5128108272463173,
+      "replicas_for_target": 8,
+      "cores_for_target": 16
+    },
+    {
+      "variant": "yolo26n-pt-imgsz1280",
+      "cores_per_replica": 3,
+      "batch": 1,
+      "frames_per_s_per_replica": 5.364603834518718,
+      "hota": 46.658473077604185,
+      "source": "regular arrivals, 300 s probes",
+      "measured_on": "k3s node node-m3-ppzfq (16 vCPU), CPU only",
+      "frames_per_s_per_core": 1.788201278172906,
+      "relative_to_c1": 0.6073238809548273,
+      "replicas_for_target": 7,
+      "cores_for_target": 21
+    },
+    {
+      "variant": "yolo26n-pt-imgsz640",
+      "cores_per_replica": 1,
+      "batch": 1,
+      "frames_per_s_per_replica": 8.833184405797699,
+      "hota": 36.56266085298927,
+      "source": "regular arrivals, 300 s probes",
+      "measured_on": "k3s node node-m3-ppzfq (16 vCPU), CPU only",
+      "frames_per_s_per_core": 8.833184405797699,
+      "relative_to_c1": 1.0,
+      "replicas_for_target": 4,
+      "cores_for_target": 4
+    }
+  ]
+}
