@@ -147,10 +147,4 @@ python web/app.py      # then open http://127.0.0.1:8001
 Python, PyTorch, Ultralytics YOLO, ByteTrack, OC-SORT, ONNX Runtime, gRPC, Docker, Kubernetes (k3s), MinIO,
 Prometheus, Grafana
 
-## Credits
-
-Built by Preya Patel and Sree Bhargavi Balija at the University of Missouri. Sree wrote most of the detection and
-tracking pipeline and the first version of the services and Kubernetes setup. Preya wrote the profiling, the
-autoscaler and the web demo, and moved the system onto the test machine.
-
 Video and labels come from [MOT17](https://motchallenge.net/data/MOT17/).
