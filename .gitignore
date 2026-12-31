@@ -1,0 +1,30 @@
+# MOT17 dataset and the slices cut from it
+data/MOT17/
+data/eval_slices/MOT17_development/
+data/eval_slices/MOT17_test/
+
+# Model weights (downloaded on first run)
+*.pt
+*.onnx
+*.pth
+
+# Registry binaries (catalog.json is tracked)
+pipeline/registry/artifacts/
+pipeline/registry/export/
+
+# Generated outputs and raw run data
+pipeline/outputs/
+runs/
+results/.mpl/
+results/**/*.log
+web/jobs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+.env
+.DS_Store
